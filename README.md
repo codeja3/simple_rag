@@ -5,12 +5,12 @@ This is an adaptation of the freeCodeCamp course "Ollama Course - Build AI Apps 
 The structure has been adapted to be more flexible. 
 
 .
-├── configurations.yaml
-├── data
-│   └── power-rules.pdf
-├── doc
-├── README.md
-├── requirements.txt
-└── src
-    └── simple_rag.py
+├── configurations.yaml   
+├── data   
+│   └── power-rules.pdf  
+├── doc  
+├── README.md  
+├── requirements.txt  
+└── src  
+    └── simple_rag.py  
 
