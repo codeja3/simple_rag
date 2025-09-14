@@ -1,0 +1,13 @@
+doc_path: "/home/ioannis/Projects/simple_rag/data"
+doc_name: "power-rules.pdf"
+embedding_model: "nomic-embed-text"
+vector_store_name: "simple-rag"
+model_name: "deepseek-r1:1.5b" #"llama3.2:3b"
+
+query_prompt: > 
+            You are an AI language model assistant. Your task is to generate
+            five different versions of the given user question to retrieve
+            documents from a vector database. By generating multiple 
+            perspectives on the user question, your goal is to help the user 
+            overcome some of the limitations of the distance-based similarity 
+            search. Provide these alternative questions separated by newlines. 
